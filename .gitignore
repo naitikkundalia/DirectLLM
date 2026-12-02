@@ -1,0 +1,69 @@
+# ---- Build output (objects, binaries, EFI images, local logs and scripts) ----
+build/
+*.o
+*.obj
+*.efi
+*.EFI
+*.img
+*.a
+*.so
+
+# ---- Reference dumps / test data (regenerate with tools/make_ref.py, tools/make_tok_ref.py) ----
+ref/
+*.bin
+*.BIN
+*.ids
+*.IDS
+
+# ---- Model weights (never commit; download separately) ----
+models/
+*.gguf
+*.gguf.*
+*.dlm
+*.DLM
+*.safetensors
+*.pt
+*.pth
+
+# ---- Python ----
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# ---- Personal files: photos, chat logs, local notes ----
+PXL_*.jpg
+IMG_*.jpg
+*.jpeg
+*.heic
+*_chat.txt
+CHAT.*
+*.log
+*.local.md
+notes/
+
+# ---- Secrets / credentials ----
+.env
+.env.*
+*.pem
+*.key
+.wslconfig
+.huggingface/
+.cache/
+
+# ---- Editor / OS ----
+.vscode/
+.idea/
+.claude/
+.claude/settings.local.json
+*.swp
+*~
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ---- Doc-generation helpers and raw transcripts (local only) ----
+docs/m8-chat-transcript.md
+docs/m8-earlier-chat.txt
+tools/render_console.py
+tools/decode_chat_ids.py
